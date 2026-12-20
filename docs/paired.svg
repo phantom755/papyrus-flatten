@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710" role="img" aria-labelledby="title desc">
+<title id="title">Length error on 31 matched mesh cases</title><desc id="desc">Each row averages the per-mesh 95th percentile on the same source faces. Lower values are better.</desc>
+<rect width="1200" height="710" fill="#f5f2ea" rx="14"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#1b3232">
+<text x="35.0" y="52.0" font-size="30" fill="#1b3232" text-anchor="start" font-weight="600">Length error on 31 matched mesh cases</text>
+<text x="35.0" y="86.0" font-size="18" fill="#4d6263" text-anchor="start" font-weight="400">Each row averages the per-mesh 95th percentile on the same source faces. Lower values are better.</text>
+<line x1="36.0" y1="110.0" x2="1164.0" y2="110.0" stroke="#c2c9bd" stroke-width="1"/>
+<text x="36.0" y="149.0" font-size="17" fill="#4d6263" text-anchor="start" font-weight="600">PHerc.</text>
+<text x="164.0" y="149.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="600">Cases</text>
+<text x="828.0" y="149.0" font-size="17" fill="#b45032" text-anchor="end" font-weight="600">Source</text>
+<text x="931.0" y="149.0" font-size="17" fill="#58699a" text-anchor="end" font-weight="600">SLIM 10</text>
+<text x="1034.0" y="149.0" font-size="17" fill="#087568" text-anchor="end" font-weight="600">Flatten</text>
+<text x="1163.0" y="149.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="600">Time ratio</text>
+<text x="198.0" y="149.0" font-size="15" fill="#4d6263" text-anchor="middle" font-weight="400">0%</text>
+<line x1="198.0" y1="165.0" x2="198.0" y2="593.0" stroke="#d5dacf" stroke-width="1"/>
+<text x="302.8" y="149.0" font-size="15" fill="#4d6263" text-anchor="middle" font-weight="400">5%</text>
+<line x1="302.8" y1="165.0" x2="302.8" y2="593.0" stroke="#d5dacf" stroke-width="1"/>
+<text x="407.6" y="149.0" font-size="15" fill="#4d6263" text-anchor="middle" font-weight="400">10%</text>
+<line x1="407.6" y1="165.0" x2="407.6" y2="593.0" stroke="#d5dacf" stroke-width="1"/>
+<text x="512.4" y="149.0" font-size="15" fill="#4d6263" text-anchor="middle" font-weight="400">15%</text>
+<line x1="512.4" y1="165.0" x2="512.4" y2="593.0" stroke="#d5dacf" stroke-width="1"/>
+<text x="617.2" y="149.0" font-size="15" fill="#4d6263" text-anchor="middle" font-weight="400">20%</text>
+<line x1="617.2" y1="165.0" x2="617.2" y2="593.0" stroke="#d5dacf" stroke-width="1"/>
+<text x="722.0" y="149.0" font-size="15" fill="#4d6263" text-anchor="middle" font-weight="400">25%</text>
+<line x1="722.0" y1="165.0" x2="722.0" y2="593.0" stroke="#d5dacf" stroke-width="1"/>
+<text x="36.0" y="199.0" font-size="19" fill="#1b3232" text-anchor="start" font-weight="600">0009B</text>
+<text x="164.0" y="199.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="400">4</text>
+<line x1="198.0" y1="181.0" x2="256.3" y2="181.0" stroke="#b45032" stroke-width="6"/>
+<circle cx="256.3" cy="181.0" r="3.5" fill="#b45032"/>
+<text x="828.0" y="199.0" font-size="18" fill="#b45032" text-anchor="end" font-weight="400">2.78%</text>
+<line x1="198.0" y1="193.0" x2="250.2" y2="193.0" stroke="#58699a" stroke-width="6"/>
+<circle cx="250.2" cy="193.0" r="3.5" fill="#58699a"/>
+<text x="931.0" y="199.0" font-size="18" fill="#58699a" text-anchor="end" font-weight="400">2.49%</text>
+<line x1="198.0" y1="205.0" x2="250.1" y2="205.0" stroke="#087568" stroke-width="6"/>
+<circle cx="250.1" cy="205.0" r="3.5" fill="#087568"/>
+<text x="1034.0" y="199.0" font-size="18" fill="#087568" text-anchor="end" font-weight="600">2.48%</text>
+<text x="1163.0" y="199.0" font-size="18" fill="#1b3232" text-anchor="end" font-weight="400">176.2×</text>
+<text x="36.0" y="261.0" font-size="19" fill="#1b3232" text-anchor="start" font-weight="600">0139</text>
+<text x="164.0" y="261.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="400">7</text>
+<line x1="198.0" y1="243.0" x2="314.1" y2="243.0" stroke="#b45032" stroke-width="6"/>
+<circle cx="314.1" cy="243.0" r="3.5" fill="#b45032"/>
+<text x="828.0" y="261.0" font-size="18" fill="#b45032" text-anchor="end" font-weight="400">5.54%</text>
+<line x1="198.0" y1="255.0" x2="294.0" y2="255.0" stroke="#58699a" stroke-width="6"/>
+<circle cx="294.0" cy="255.0" r="3.5" fill="#58699a"/>
+<text x="931.0" y="261.0" font-size="18" fill="#58699a" text-anchor="end" font-weight="400">4.58%</text>
+<line x1="198.0" y1="267.0" x2="289.6" y2="267.0" stroke="#087568" stroke-width="6"/>
+<circle cx="289.6" cy="267.0" r="3.5" fill="#087568"/>
+<text x="1034.0" y="261.0" font-size="18" fill="#087568" text-anchor="end" font-weight="600">4.37%</text>
+<text x="1163.0" y="261.0" font-size="18" fill="#1b3232" text-anchor="end" font-weight="400">225.4×</text>
+<text x="36.0" y="323.0" font-size="19" fill="#1b3232" text-anchor="start" font-weight="600">0172</text>
+<text x="164.0" y="323.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="400">7</text>
+<line x1="198.0" y1="305.0" x2="282.1" y2="305.0" stroke="#b45032" stroke-width="6"/>
+<circle cx="282.1" cy="305.0" r="3.5" fill="#b45032"/>
+<text x="828.0" y="323.0" font-size="18" fill="#b45032" text-anchor="end" font-weight="400">4.01%</text>
+<line x1="198.0" y1="317.0" x2="256.7" y2="317.0" stroke="#58699a" stroke-width="6"/>
+<circle cx="256.7" cy="317.0" r="3.5" fill="#58699a"/>
+<text x="931.0" y="323.0" font-size="18" fill="#58699a" text-anchor="end" font-weight="400">2.80%</text>
+<line x1="198.0" y1="329.0" x2="256.4" y2="329.0" stroke="#087568" stroke-width="6"/>
+<circle cx="256.4" cy="329.0" r="3.5" fill="#087568"/>
+<text x="1034.0" y="323.0" font-size="18" fill="#087568" text-anchor="end" font-weight="600">2.79%</text>
+<text x="1163.0" y="323.0" font-size="18" fill="#1b3232" text-anchor="end" font-weight="400">391.0×</text>
+<text x="36.0" y="385.0" font-size="19" fill="#1b3232" text-anchor="start" font-weight="600">0211</text>
+<text x="164.0" y="385.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="400">1</text>
+<line x1="198.0" y1="367.0" x2="286.9" y2="367.0" stroke="#b45032" stroke-width="6"/>
+<circle cx="286.9" cy="367.0" r="3.5" fill="#b45032"/>
+<text x="828.0" y="385.0" font-size="18" fill="#b45032" text-anchor="end" font-weight="400">4.24%</text>
+<line x1="198.0" y1="379.0" x2="271.5" y2="379.0" stroke="#58699a" stroke-width="6"/>
+<circle cx="271.5" cy="379.0" r="3.5" fill="#58699a"/>
+<text x="931.0" y="385.0" font-size="18" fill="#58699a" text-anchor="end" font-weight="400">3.51%</text>
+<line x1="198.0" y1="391.0" x2="271.9" y2="391.0" stroke="#087568" stroke-width="6"/>
+<circle cx="271.9" cy="391.0" r="3.5" fill="#087568"/>
+<text x="1034.0" y="385.0" font-size="18" fill="#087568" text-anchor="end" font-weight="600">3.53%</text>
+<text x="1163.0" y="385.0" font-size="18" fill="#1b3232" text-anchor="end" font-weight="400">123.1×</text>
+<text x="36.0" y="447.0" font-size="19" fill="#1b3232" text-anchor="start" font-weight="600">0800</text>
+<text x="164.0" y="447.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="400">6</text>
+<line x1="198.0" y1="429.0" x2="242.1" y2="429.0" stroke="#b45032" stroke-width="6"/>
+<circle cx="242.1" cy="429.0" r="3.5" fill="#b45032"/>
+<text x="828.0" y="447.0" font-size="18" fill="#b45032" text-anchor="end" font-weight="400">2.10%</text>
+<line x1="198.0" y1="441.0" x2="231.4" y2="441.0" stroke="#58699a" stroke-width="6"/>
+<circle cx="231.4" cy="441.0" r="3.5" fill="#58699a"/>
+<text x="931.0" y="447.0" font-size="18" fill="#58699a" text-anchor="end" font-weight="400">1.59%</text>
+<line x1="198.0" y1="453.0" x2="231.4" y2="453.0" stroke="#087568" stroke-width="6"/>
+<circle cx="231.4" cy="453.0" r="3.5" fill="#087568"/>
+<text x="1034.0" y="447.0" font-size="18" fill="#087568" text-anchor="end" font-weight="600">1.59%</text>
+<text x="1163.0" y="447.0" font-size="18" fill="#1b3232" text-anchor="end" font-weight="400">38.9×</text>
+<text x="36.0" y="509.0" font-size="19" fill="#1b3232" text-anchor="start" font-weight="600">0841</text>
+<text x="164.0" y="509.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="400">3</text>
+<line x1="198.0" y1="491.0" x2="507.7" y2="491.0" stroke="#b45032" stroke-width="6"/>
+<circle cx="507.7" cy="491.0" r="3.5" fill="#b45032"/>
+<text x="828.0" y="509.0" font-size="18" fill="#b45032" text-anchor="end" font-weight="400">14.77%</text>
+<line x1="198.0" y1="503.0" x2="425.6" y2="503.0" stroke="#58699a" stroke-width="6"/>
+<circle cx="425.6" cy="503.0" r="3.5" fill="#58699a"/>
+<text x="931.0" y="509.0" font-size="18" fill="#58699a" text-anchor="end" font-weight="400">10.86%</text>
+<line x1="198.0" y1="515.0" x2="421.9" y2="515.0" stroke="#087568" stroke-width="6"/>
+<circle cx="421.9" cy="515.0" r="3.5" fill="#087568"/>
+<text x="1034.0" y="509.0" font-size="18" fill="#087568" text-anchor="end" font-weight="600">10.68%</text>
+<text x="1163.0" y="509.0" font-size="18" fill="#1b3232" text-anchor="end" font-weight="400">155.5×</text>
+<text x="36.0" y="571.0" font-size="19" fill="#1b3232" text-anchor="start" font-weight="600">1447</text>
+<text x="164.0" y="571.0" font-size="17" fill="#4d6263" text-anchor="end" font-weight="400">3</text>
+<line x1="198.0" y1="553.0" x2="694.2" y2="553.0" stroke="#b45032" stroke-width="6"/>
+<circle cx="694.2" cy="553.0" r="3.5" fill="#b45032"/>
+<text x="828.0" y="571.0" font-size="18" fill="#b45032" text-anchor="end" font-weight="400">23.68%</text>
+<line x1="198.0" y1="565.0" x2="472.9" y2="565.0" stroke="#58699a" stroke-width="6"/>
+<circle cx="472.9" cy="565.0" r="3.5" fill="#58699a"/>
+<text x="931.0" y="571.0" font-size="18" fill="#58699a" text-anchor="end" font-weight="400">13.12%</text>
+<line x1="198.0" y1="577.0" x2="463.9" y2="577.0" stroke="#087568" stroke-width="6"/>
+<circle cx="463.9" cy="577.0" r="3.5" fill="#087568"/>
+<text x="1034.0" y="571.0" font-size="18" fill="#087568" text-anchor="end" font-weight="600">12.69%</text>
+<text x="1163.0" y="571.0" font-size="18" fill="#1b3232" text-anchor="end" font-weight="400">160.7×</text>
+<line x1="36.0" y1="606.0" x2="1164.0" y2="606.0" stroke="#c2c9bd" stroke-width="1"/>
+<text x="36.0" y="643.0" font-size="18" fill="#4d6263" text-anchor="start" font-weight="400">Time ratio is the median of paired libigl SLIM 10 / Papyrus Flatten map times. Export is excluded.</text>
+<text x="36.0" y="676.0" font-size="18" fill="#4d6263" text-anchor="start" font-weight="400">The seven PHerc. 0172 comparisons use 240 × 240 windows. The other 24 use complete grids.</text>
+</g></svg>

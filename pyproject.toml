@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "papyrus-flatten"
+version = "1.0.0"
+description = "Flatten TIFXYZ grids and limit geometric drift during resampling"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+dependencies = [
+  "numpy>=1.26,<3",
+  "scipy>=1.12,<2",
+  "tifffile>=2024.8.10",
+  "imagecodecs>=2024.6.1",
+]
+
+[project.optional-dependencies]
+bench = ["libigl==2.6.3", "pillow>=10"]
+
+[project.scripts]
+papyrus-flatten = "papyrus_flatten.__main__:main"
+
+[project.urls]
+Source = "https://github.com/phantom755/papyrus-flatten"
+
+[tool.setuptools]
+packages = ["papyrus_flatten"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "RUF059"]

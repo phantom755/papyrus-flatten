@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Papyrus Flatten • Private scan review</title>
+<style>
+:root {color-scheme:dark;--paper:#eae4d9;--muted:#c3c4be;--rule:#3c4543;--ink:#121b1c;--sea:#76e6c0;--ochre:#ffca7d}
+* {box-sizing:border-box}
+body {background:var(--ink);color:var(--paper);font:16px/1.55 system-ui,sans-serif;margin:0}
+main {max-width:1950px;margin:0 auto;padding:2rem clamp(1rem,3vw,4rem) 3rem}
+header,.row,nav,.card-title {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+h1,h2,p {margin:0}
+h1 {font:400 clamp(2rem,3.1vw,3.3rem)/1.22 Georgia,serif;letter-spacing:-.02em}
+h2 {font-size:1rem;letter-spacing:-.01em}
+small,footer,.muted,aside {color:var(--muted);font-size:.89rem}
+.eyebrow {text-transform:uppercase;letter-spacing:.15em;font-size:.76rem;font-weight:650;color:var(--sea);margin-bottom:.5rem}
+header {margin-bottom:1.4rem}
+header aside {max-width:38em}
+#tabs,.group {display:flex;gap:.32rem;flex-wrap:wrap}
+button {font:inherit;font-size:.91rem;padding:.5rem .9rem;border-radius:.4rem;background:#202c2d;border:1px solid #445252;color:var(--paper);cursor:pointer}
+button[aria-pressed="true"] {background:var(--paper);color:var(--ink);border-color:var(--paper);font-weight:600}
+button:hover,button:focus-visible {outline:2px solid var(--sea)}
+#tabs button[aria-pressed="true"] {background:var(--sea);border-color:var(--sea)}
+nav {border-block:1px solid var(--rule);padding:1rem 0}
+.row {margin:1.3rem 0}
+code,b {color:var(--paper);font-size:.91rem}
+#cases {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+article {background:#202c2c;border-radius:8px;overflow:hidden}
+.card-title {padding:.8rem;gap:.25rem}
+.card-title strong {font-variant-numeric:tabular-nums;color:var(--ochre)}
+article:last-child strong,article:nth-child(3) strong {color:var(--sea)}
+.raster {position:relative;overflow:hidden;aspect-ratio:1/1;background:#0e0e0e;cursor:crosshair}
+img {display:block;width:100%;height:100%;transform-origin:var(--origin,50% 50%);transform:scale(var(--zoom,1))}
+.note {font-size:.83rem;line-height:1.5;color:var(--muted);padding:.85rem}
+#meta {font-size:.95rem}
+#scale {white-space:nowrap}
+footer {max-width:94em;border-top:1px solid var(--rule);padding-top:1rem}
+footer p+p {margin-top:.55rem}
+summary {cursor:pointer;color:var(--paper)}
+details {margin:1.15rem 0}
+@media(max-width:1220px){#cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){#cases{grid-template-columns:1fr}button{font-size: .85rem}main{padding-top:1.25rem}}
+</style>
+</head>
+<body>
+<main>
+<header><div><p class="eyebrow">Papyrus Flatten &nbsp; / &nbsp; Private review</p><h1>One surface, four views</h1></div>
+<aside>Compare the fibers on a patch of papyrus with the same region in a horizontal slice of the scan. All images come from the original CT. Keep this page local under the Vesuvius Challenge data terms.</aside></header>
+<nav aria-label="Selection"><div id="tabs" class="group" role="group" aria-label="Scroll"></div><div id="modes" class="group" role="group" aria-label="Image">
+<button data-value="fibers">Fibers</button><button data-value="raw">Surface CT</button><button data-value="xy">XY section</button></div><button id="screen" aria-pressed="false">Apply CT screen</button></nav>
+<div class="row"><p id="meta" aria-live="polite"></p><div id="zooms" class="group" role="group" aria-label="Magnification"><button data-value="1">1×</button><button data-value="2">2×</button><button data-value="4">4×</button></div></div>
+<div id="cases"></div>
+<div class="row"><p class="muted" id="hint"></p><b id="scale"></b></div>
+<footer>
+<p id="report"></p><p id="screenReport"></p>
+<details open><summary>Reading the comparisons</summary>
+<p>Each number at the top right of an image is the 95th percentile of local length error. The three layout views share the original triangles and the same CT positions. The last view uses a new lattice with half the grid spacing. Its error is measured on its retained faces, so it has a different denominator.</p>
+<p>Surface CT displays one trilinear sample at the sheet. Fibers averages the samples at −2, 0 and +2 voxels along the local normal, then subtracts a broad blur to emphasize texture. Both use common contrast limits set by the input for that scroll. The comparison does not apply an ink detector.</p>
+<p>The XY view shows one native slice at the stated Z coordinate. Amber marks the source intersection, green marks the export and blue marks the optional CT screen. The same source contour applies to the two planar fits. A gap in either output can indicate an omitted face. Inspect several slices before trusting a segmentation. In the surface views, the CT screen button changes only the fourth panel.</p>
+</details>
+<p>Source data from the Vesuvius Challenge and EduceLab-Scrolls. This page was built locally. Do not publish or redistribute the scan excerpts.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const data=/*REPORT*/[];
+const byId=id=>document.getElementById(id);
+const names=["Input","SLIM · 10 steps","Papyrus Flatten","Filtered export"];
+const methods=["input","slim","layout","export"];
+const notes=["Original TIFXYZ spacing.","Symmetric Dirichlet fit on the same mesh.","Cosine transform fit on the same mesh.","Uniform lattice with the 3D displacement check."];
+let active=0,mode="fibers",zoom=1,screened=false;
+const buttons=(id,value)=>byId(id).querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.value===String(value))));
+const percent=n=>(n*100).toFixed(2)+"%";
+const stage=byId("cases");
+function focusAt(a,b){stage.style.setProperty("--origin",(a*100)+"% "+(b*100)+"%")}
+function magnify(z){zoom=Number(z);stage.style.setProperty("--zoom",zoom);buttons("zooms",z)}
+function draw(){
+  const row=data[active];if(!row){byId("meta").textContent="Generate the local page with python -m bench.gallery.";return}
+  const isXY=mode==="xy", s=row.stats, area=s.export.physical_area_voxel2/s.input.physical_area_voxel2;
+  const [z,y,x]=row.center,[y0,y1,x0,x1]=row.bounds;
+  const control=byId("screen");control.hidden=isXY;control.setAttribute("aria-pressed",String(screened));control.textContent=screened?"CT screen on":"Apply CT screen";
+  buttons("tabs",active);buttons("modes",mode);magnify(zoom);focusAt(.5,.5);
+  byId("meta").textContent="PHerc. "+row.id.slice(0,4)+"    ·    "+row.id.slice(5)+"    ·    X "+x+"   Y "+y+"   Z "+z;
+  stage.replaceChildren();
+  methods.forEach((k,i)=>{
+    const card=document.createElement("article"), title=document.createElement("div"), h=document.createElement("h2"), val=document.createElement("strong"), raster=document.createElement("div"), img=new Image(), note=document.createElement("p");
+    title.className="card-title"; raster.className="raster"; note.className="note";
+    const useScreen=screened&&i===3;
+    h.textContent=isXY?["CT slice","Source outline","Export outline","CT screen"][i]:useScreen?"CT screen":names[i];
+    val.textContent=isXY?["","Input","Filtered","Optional"][i]:percent(useScreen?row.screen.p95_stretch:s[k].p95);
+    title.append(h,val);
+    const imageKey=isXY?["section","input_xy","export_xy","screen_xy"][i]:(useScreen?"screen":k)+"_"+mode;
+    img.src=row.images[imageKey];img.alt=h.textContent+" on PHerc. "+row.id.slice(0,4);
+    raster.append(img);
+    raster.addEventListener("pointermove",event=>{
+      if(zoom===1||event.pointerType==="touch")return;
+      const rect=raster.getBoundingClientRect();
+      focusAt((event.clientX-rect.left)/rect.width,(event.clientY-rect.top)/rect.height);
+    });
+    raster.addEventListener("click",event=>{
+      const rect=raster.getBoundingClientRect();focusAt((event.clientX-rect.left)/rect.width,(event.clientY-rect.top)/rect.height);
+      magnify(zoom===1?2:zoom===2?4:1);
+    });
+    note.textContent=isXY?["Unmarked level-zero slice.","All three layouts use this 3D path.","Intersection after resampling and filtering.","Weak CT clusters withheld. Check the new gaps."][i]:useScreen?"Excludes clusters with weak nearby CT signal.":notes[i];
+    card.append(title,raster,note);stage.append(card);
+  });
+  byId("hint").textContent=(isXY?"The contours show the same physical slice at native scale.":"All views center on the same source vertex. The frames can clip edges.")+" Select an image to zoom in sync.";
+  byId("scale").textContent=row.voxel_um+" µm per voxel   ·   "+((isXY?768:1216)*row.voxel_um/1000).toFixed(2)+" mm across at 1×";
+  byId("screenReport").textContent="The optional CT screen omits "+row.screen.flagged_nodes.toLocaleString()+" additional nodes and keeps "+percent(row.screen.area_ratio_to_input)+" of the input area. Weak response alone does not rule out damaged papyrus.";
+  byId("report").textContent="Source rows "+y0+"–"+(y1-1)+" and columns "+x0+"–"+(x1-1)+". The output retains "+percent(area)+" of the source area. The largest per-face 3D displacement changes from "+row.drift.peak_before.toFixed(2)+" to "+row.drift.peak_after.toFixed(2)+" voxels after omitting "+row.drift.removed_faces.toLocaleString()+" faces. The source itself can contain errors.";
+}
+byId("screen").onclick=()=>{screened=!screened;draw()};
+data.forEach((row,i)=>{const b=document.createElement("button");b.dataset.value=i;b.textContent="PHerc. "+row.id.slice(0,4);b.onclick=()=>{active=i;draw()};byId("tabs").append(b)});
+byId("modes").querySelectorAll("button").forEach(b=>b.onclick=()=>{mode=b.dataset.value;draw()});
+byId("zooms").querySelectorAll("button").forEach(b=>b.onclick=()=>magnify(b.dataset.value));
+draw();
+</script>
+</body>
+</html>

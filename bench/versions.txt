@@ -1,0 +1,7 @@
+# Versions used for the published measurements under CPython 3.12.10.
+numpy==2.5.5
+scipy==1.18.1
+tifffile==2026.12.12
+imagecodecs==2026.11.11
+libigl==2.6.3
+pillow==13.0.0

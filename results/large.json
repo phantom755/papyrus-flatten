@@ -1,0 +1,597 @@
+{
+  "run": {
+    "python": "3.12.10",
+    "system": "Windows",
+    "machine": "AMD64",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "tifffile": "2026.12.12",
+      "imagecodecs": "2026.11.11"
+    },
+    "manifest_sha256": "8d58413359d9c2d6d0141a3a249d41a4106aed90d2a11c51e11e178c4714159a",
+    "repeats": 3,
+    "paired": false,
+    "ids": [
+      "0009B-20250510172639",
+      "0009B-20250510172804",
+      "0009B-20250511200236",
+      "0009B-20250919064353",
+      "0211-20261028201525",
+      "0800-20251028213516",
+      "0800-20251028220042",
+      "0800-20251028220955",
+      "0800-20251028222030",
+      "0800-20251028225813",
+      "0800-20251029010146",
+      "0841-20260220213127",
+      "0841-20260220214732",
+      "0841-20260221022814",
+      "1447-20260928183143",
+      "1447-20260928183144",
+      "1447-20260928183145",
+      "0139-20250108000000",
+      "0139-20250223000000",
+      "0139-20260115000001",
+      "0139-20260206000001",
+      "0139-20260220000000",
+      "0139-20260306000001",
+      "0139-20260325000000",
+      "0172-20250917143559",
+      "0172-20250926153406",
+      "0172-20251110135146",
+      "0172-20251113130119",
+      "0172-20251115002744",
+      "0172-20251204101314",
+      "0172-20251211095724"
+    ]
+  },
+  "cases": [
+    {
+      "id": "0172-20250917143559",
+      "group": "additional",
+      "source_shape": [
+        630,
+        687
+      ],
+      "bounds": [
+        0,
+        630,
+        0,
+        687
+      ],
+      "input": {
+        "triangles": 770456,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 153502476.10555923,
+        "planar_area_voxel2": 154091200.0,
+        "p50": 0.014012825088805081,
+        "p95": 0.046210123201887554,
+        "p99": 0.07930466248637841,
+        "p95_bidirectional": 0.04781793969507603,
+        "fraction_above_10pct": 0.004964592397229692,
+        "fraction_above_30pct": 0.00030890797138318084
+      },
+      "seconds": {
+        "flatten": [
+          1.420977299916558,
+          1.4299847000511363,
+          1.473889600019902
+        ],
+        "resample": [
+          0.7070513999788091,
+          0.8792857000371441,
+          0.7691905000247061
+        ]
+      },
+      "flatten": {
+        "triangles": 770456,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 153502476.10555923,
+        "planar_area_voxel2": 153452854.70455176,
+        "p50": 0.012959457800270968,
+        "p95": 0.04107947355711958,
+        "p99": 0.06520340385449118,
+        "p95_bidirectional": 0.04209857549176704,
+        "fraction_above_10pct": 0.0019819431609332653,
+        "fraction_above_30pct": 9.604701631241759e-05
+      },
+      "layout": {
+        "initial_margin": -1.1827239990234375,
+        "final_margin": 0.14981615413235266,
+        "corrections": 2,
+        "fraction": 1.0,
+        "limited": 0
+      },
+      "export": {
+        "triangles": 764016,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 152593304.66936105,
+        "planar_area_voxel2": 152803200.0,
+        "p50": 0.012796668724884663,
+        "p95": 0.0406693393441572,
+        "p99": 0.06373860886715316,
+        "p95_bidirectional": 0.04178389177236497,
+        "fraction_above_10pct": 0.001708079411949488,
+        "fraction_above_30pct": 3.9266193378149146e-05
+      },
+      "raster": {
+        "area_ratio": 0.9940771545888748,
+        "cut_nodes": 4,
+        "nodes": 383509,
+        "roundtrip_max_steps": 2.2914314707516465e-13
+      }
+    },
+    {
+      "id": "0172-20250926153406",
+      "group": "additional",
+      "source_shape": [
+        728,
+        625
+      ],
+      "bounds": [
+        0,
+        728,
+        0,
+        625
+      ],
+      "input": {
+        "triangles": 567288,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 113073362.04596649,
+        "planar_area_voxel2": 113457600.0,
+        "p50": 0.01919752481297471,
+        "p95": 0.1038240289982357,
+        "p99": 0.42695247290186006,
+        "p95_bidirectional": 0.11186704118258022,
+        "fraction_above_10pct": 0.052342020278941206,
+        "fraction_above_30pct": 0.016150526716588398
+      },
+      "seconds": {
+        "flatten": [
+          1.1934312999946997,
+          1.2155797000741586,
+          1.249680700013414
+        ],
+        "resample": [
+          0.5976024999981746,
+          0.6926317999605089,
+          0.6866751000052318
+        ]
+      },
+      "flatten": {
+        "triangles": 567288,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 113073362.04596649,
+        "planar_area_voxel2": 112235560.24307527,
+        "p50": 0.01648034611357896,
+        "p95": 0.0720478809651436,
+        "p99": 0.2675666289480162,
+        "p95_bidirectional": 0.075317785635457,
+        "fraction_above_10pct": 0.033240611470716816,
+        "fraction_above_30pct": 0.008570602586340624
+      },
+      "layout": {
+        "initial_margin": -2.156947612762451,
+        "final_margin": 0.07193429839870114,
+        "corrections": 4,
+        "fraction": 1.0,
+        "limited": 1240
+      },
+      "export": {
+        "triangles": 557125,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 111556332.63481331,
+        "planar_area_voxel2": 111425000.0,
+        "p50": 0.016286768721914924,
+        "p95": 0.06385297304633557,
+        "p99": 0.21605886737368307,
+        "p95_bidirectional": 0.06674008124536845,
+        "fraction_above_10pct": 0.0259457033879291,
+        "fraction_above_30pct": 0.006881759030738165
+      },
+      "raster": {
+        "area_ratio": 0.9865836711343519,
+        "cut_nodes": 115,
+        "nodes": 280500,
+        "roundtrip_max_steps": 2.3437142008433856e-13
+      }
+    },
+    {
+      "id": "0172-20251110135146",
+      "group": "additional",
+      "source_shape": [
+        632,
+        484
+      ],
+      "bounds": [
+        0,
+        632,
+        0,
+        484
+      ],
+      "input": {
+        "triangles": 520662,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 102609334.85530025,
+        "planar_area_voxel2": 104132400.0,
+        "p50": 0.01769007129962985,
+        "p95": 0.08418275794160887,
+        "p99": 0.45396093303094,
+        "p95_bidirectional": 0.08903199147394869,
+        "fraction_above_10pct": 0.04142034563690072,
+        "fraction_above_30pct": 0.015199880152574992
+      },
+      "seconds": {
+        "flatten": [
+          0.7621139000402763,
+          0.869381400058046,
+          0.8360039000399411
+        ],
+        "resample": [
+          0.5110107000218704,
+          0.5859773999545723,
+          0.47347910003736615
+        ]
+      },
+      "flatten": {
+        "triangles": 520662,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 102609334.85530025,
+        "planar_area_voxel2": 102642172.09460099,
+        "p50": 0.012828270915561046,
+        "p95": 0.053384611034972634,
+        "p99": 0.21020796498166613,
+        "p95_bidirectional": 0.05477192082192929,
+        "fraction_above_10pct": 0.023143613323038745,
+        "fraction_above_30pct": 0.006117212318164184
+      },
+      "layout": {
+        "initial_margin": -1.3540594577789307,
+        "final_margin": 0.08895564361570674,
+        "corrections": 2,
+        "fraction": 1.0,
+        "limited": 1051
+      },
+      "export": {
+        "triangles": 510613,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 101613202.85491966,
+        "planar_area_voxel2": 102122600.0,
+        "p50": 0.012648819431778424,
+        "p95": 0.04673093545380204,
+        "p99": 0.1502925517605989,
+        "p95_bidirectional": 0.04796950174646884,
+        "fraction_above_10pct": 0.01561064837753837,
+        "fraction_above_30pct": 0.004876491589520831
+      },
+      "raster": {
+        "area_ratio": 0.9902919943708305,
+        "cut_nodes": 34,
+        "nodes": 256613,
+        "roundtrip_max_steps": 1.2710574864626038e-13
+      }
+    },
+    {
+      "id": "0172-20251113130119",
+      "group": "additional",
+      "source_shape": [
+        636,
+        757
+      ],
+      "bounds": [
+        0,
+        636,
+        0,
+        757
+      ],
+      "input": {
+        "triangles": 873740,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 174075322.41555756,
+        "planar_area_voxel2": 174748000.0,
+        "p50": 0.012098452283780758,
+        "p95": 0.04260009481133525,
+        "p99": 0.11934077516112608,
+        "p95_bidirectional": 0.04391738256763984,
+        "fraction_above_10pct": 0.013114885435026438,
+        "fraction_above_30pct": 0.0025762812736054206
+      },
+      "seconds": {
+        "flatten": [
+          1.8116032999241725,
+          1.618774399976246,
+          1.592451100004837
+        ],
+        "resample": [
+          0.8452689000405371,
+          0.9360943000065163,
+          1.0040630999719724
+        ]
+      },
+      "flatten": {
+        "triangles": 873740,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 174075322.41555756,
+        "planar_area_voxel2": 174025103.68074632,
+        "p50": 0.011828235555454258,
+        "p95": 0.035117765684778,
+        "p99": 0.07168832389223363,
+        "p95_bidirectional": 0.03594078075953222,
+        "fraction_above_10pct": 0.0054112207292787325,
+        "fraction_above_30pct": 0.0007450729049831758
+      },
+      "layout": {
+        "initial_margin": -0.15916913747787476,
+        "final_margin": 0.09975518880977319,
+        "corrections": 1,
+        "fraction": 1.0,
+        "limited": 171
+      },
+      "export": {
+        "triangles": 867060,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 173242009.1416735,
+        "planar_area_voxel2": 173412000.0,
+        "p50": 0.011731690874322354,
+        "p95": 0.03467657208024634,
+        "p99": 0.06664915567869896,
+        "p95_bidirectional": 0.03553467047561155,
+        "fraction_above_10pct": 0.004313426983138422,
+        "fraction_above_30pct": 0.0006354808202431204
+      },
+      "raster": {
+        "area_ratio": 0.995212915522312,
+        "cut_nodes": 8,
+        "nodes": 434967,
+        "roundtrip_max_steps": 2.5421149729252077e-13
+      }
+    },
+    {
+      "id": "0172-20251115002744",
+      "group": "additional",
+      "source_shape": [
+        800,
+        2927
+      ],
+      "bounds": [
+        0,
+        800,
+        0,
+        2927
+      ],
+      "input": {
+        "triangles": 3581755,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 709211530.824836,
+        "planar_area_voxel2": 716351000.0,
+        "p50": 0.028333670343693496,
+        "p95": 0.14214475917208197,
+        "p99": 0.3919023165957796,
+        "p95_bidirectional": 0.15210155551807644,
+        "fraction_above_10pct": 0.07419323767259346,
+        "fraction_above_30pct": 0.01744256656303963
+      },
+      "seconds": {
+        "flatten": [
+          8.59479750005994,
+          8.543900599936023,
+          8.556023599929176
+        ],
+        "resample": [
+          3.2803810000186786,
+          3.5489362999796867,
+          3.4991377000696957
+        ]
+      },
+      "flatten": {
+        "triangles": 3581755,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 709211530.824836,
+        "planar_area_voxel2": 706413614.4415615,
+        "p50": 0.023578401572641905,
+        "p95": 0.11707297732076605,
+        "p99": 0.35298107468158424,
+        "p95_bidirectional": 0.12289407667066972,
+        "fraction_above_10pct": 0.05991755438325625,
+        "fraction_above_30pct": 0.013113403903952114
+      },
+      "layout": {
+        "initial_margin": -3.060770034790039,
+        "final_margin": 0.03660580896214782,
+        "corrections": 3,
+        "fraction": 1.0,
+        "limited": 3472
+      },
+      "export": {
+        "triangles": 3520912,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 703302469.4917039,
+        "planar_area_voxel2": 704182400.0,
+        "p50": 0.02353723793348389,
+        "p95": 0.10726935062476876,
+        "p99": 0.3100661849466248,
+        "p95_bidirectional": 0.11243805047571287,
+        "fraction_above_10pct": 0.05445549334945037,
+        "fraction_above_30pct": 0.010544143108376466
+      },
+      "raster": {
+        "area_ratio": 0.9916681256912734,
+        "cut_nodes": 235,
+        "nodes": 1765751,
+        "roundtrip_max_steps": 9.165725883006586e-13
+      }
+    },
+    {
+      "id": "0172-20251204101314",
+      "group": "additional",
+      "source_shape": [
+        677,
+        628
+      ],
+      "bounds": [
+        0,
+        677,
+        0,
+        628
+      ],
+      "input": {
+        "triangles": 573111,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 112738546.70323142,
+        "planar_area_voxel2": 114622200.0,
+        "p50": 0.017508144870598707,
+        "p95": 0.11034216465546487,
+        "p99": 0.4790854752795963,
+        "p95_bidirectional": 0.1187480428909653,
+        "fraction_above_10pct": 0.05568903755118991,
+        "fraction_above_30pct": 0.017975575412092944
+      },
+      "seconds": {
+        "flatten": [
+          1.82714070007205,
+          1.8088071000529453,
+          1.668175800004974
+        ],
+        "resample": [
+          0.6652317999396473,
+          0.6106550999684259,
+          0.616781200049445
+        ]
+      },
+      "flatten": {
+        "triangles": 573111,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 112738546.70323142,
+        "planar_area_voxel2": 112738054.36640576,
+        "p50": 0.013582117983921616,
+        "p95": 0.06375277789851308,
+        "p99": 0.2188076003501469,
+        "p95_bidirectional": 0.06650890847422009,
+        "fraction_above_10pct": 0.02754440239325366,
+        "fraction_above_30pct": 0.006192517679821186
+      },
+      "layout": {
+        "initial_margin": -2.409367322921753,
+        "final_margin": 0.09270658148498145,
+        "corrections": 3,
+        "fraction": 1.0,
+        "limited": 964
+      },
+      "export": {
+        "triangles": 560590,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 111636169.30232227,
+        "planar_area_voxel2": 112118000.0,
+        "p50": 0.013353280618710883,
+        "p95": 0.055717495411593834,
+        "p99": 0.17410518211374842,
+        "p95_bidirectional": 0.05793672683246487,
+        "fraction_above_10pct": 0.020050304143848445,
+        "fraction_above_30pct": 0.005276583599422038
+      },
+      "raster": {
+        "area_ratio": 0.9902218235630533,
+        "cut_nodes": 37,
+        "nodes": 281781,
+        "roundtrip_max_steps": 1.6077746776921858e-13
+      }
+    },
+    {
+      "id": "0172-20251211095724",
+      "group": "additional",
+      "source_shape": [
+        533,
+        645
+      ],
+      "bounds": [
+        0,
+        533,
+        0,
+        645
+      ],
+      "input": {
+        "triangles": 631428,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 126159318.94982561,
+        "planar_area_voxel2": 126285600.0,
+        "p50": 0.014528569583624862,
+        "p95": 0.04072296674622929,
+        "p99": 0.0812407488155107,
+        "p95_bidirectional": 0.041751691619892346,
+        "fraction_above_10pct": 0.007057019961104037,
+        "fraction_above_30pct": 0.0016312231956771002
+      },
+      "seconds": {
+        "flatten": [
+          0.9435278999153525,
+          0.9147095000371337,
+          1.0003758000675589
+        ],
+        "resample": [
+          0.6744632000336424,
+          0.6550035999389365,
+          0.6420901999808848
+        ]
+      },
+      "flatten": {
+        "triangles": 631428,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 126159318.94982561,
+        "planar_area_voxel2": 126106371.2695219,
+        "p50": 0.013900763718729392,
+        "p95": 0.038650645752325546,
+        "p99": 0.06916861323447736,
+        "p95_bidirectional": 0.039443288446987544,
+        "fraction_above_10pct": 0.005416294494384158,
+        "fraction_above_30pct": 0.0006809960913991777
+      },
+      "layout": {
+        "initial_margin": -0.06401866674423218,
+        "final_margin": 0.11044452341316835,
+        "corrections": 1,
+        "fraction": 1.0,
+        "limited": 122
+      },
+      "export": {
+        "triangles": 627981,
+        "negative_orientation": 0,
+        "degenerate": 0,
+        "physical_area_voxel2": 125513768.59271722,
+        "planar_area_voxel2": 125596200.0,
+        "p50": 0.013839339116193505,
+        "p95": 0.038235846672167506,
+        "p99": 0.06519894793173758,
+        "p95_bidirectional": 0.03905907886826254,
+        "fraction_above_10pct": 0.004610012086352931,
+        "fraction_above_30pct": 0.0006481087803611893
+      },
+      "raster": {
+        "area_ratio": 0.9948830545180326,
+        "cut_nodes": 6,
+        "nodes": 315237,
+        "roundtrip_max_steps": 2.3437142008433856e-13
+      }
+    }
+  ]
+}
